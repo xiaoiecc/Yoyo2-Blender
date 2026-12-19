@@ -2,7 +2,7 @@
 
 [**下载工程 Yoyo2.blend**](https://github.com/xiaoiecc/Yoyo2-Blender/releases/latest/download/Yoyo2.blend)　·　[原作 MV](https://www.bilibili.com/video/BV1WWpn6oEr4/)
 
-r-906 feat. 足立レイ《Yoyo2》的非官方影像复刻。使用 GPT（Codex）与 Blender 制作，根据成片逐轮校对运动、光色与节奏。
+r-906 feat. 足立レイ《Yoyo2》的非官方影像复刻。使用 GPT-6.3 Astra 与 Blender 制作，根据成片逐轮校对运动、光色与节奏。
 
 **1920 × 1080　/　24 ÷ 1.001 fps　/　5925 帧　/　Blender 4.5 LTS**
 
@@ -15,7 +15,7 @@ r-906 feat. 足立レイ《Yoyo2》的非官方影像复刻。使用 GPT（Codex
 
 ## 工程文件
 
-公开的是成片完成后整理的可编辑学习版，个别成像与投稿版有差异。单个文件包含音轨、五份重建字样、刚体缓存和中文手册。使用 Blender 4.5.18 测试，无需附加插件或开启脚本自动执行。部分镜头含快速闪光。
+公开的是成片完成后整理的可编辑学习版，个别成像与投稿版有差异。单个文件包含音轨、五份重建字样、刚体缓存和中文手册。使用 Blender 4.5.18 测试，无需附加插件或开启脚本自动执行。
 
 ## 原作
 
