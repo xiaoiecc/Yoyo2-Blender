@@ -1,12 +1,14 @@
 # Yoyo2　/　Blender MV 复刻
 
-[**下载工程 Yoyo2.blend**](https://github.com/xiaoiecc/Yoyo2-Blender/releases/latest/download/Yoyo2.blend)　·　[原作 MV](https://www.bilibili.com/video/BV1WWpn6oEr4/)
+[**下载工程 Yoyo2.blend**](https://github.com/xiaoiecc/Yoyo2-Blender/releases/latest/download/Yoyo2.blend)　·　[P1 镜头之外](https://www.bilibili.com/video/BV1GpU5zeEU8/)　·　[P2 完整 MV](https://www.bilibili.com/video/BV1GpU5zeEU8/?p=2)　·　[原作 MV](https://www.bilibili.com/video/BV1WWpn6oEr4/)
 
 r-906 feat. 足立レイ《Yoyo2》的非官方影像复刻。使用 GPT-6.3 Astra 与 Blender 制作，根据成片逐轮校对运动、光色与节奏。
 
 **1920 × 1080　/　24 ÷ 1.001 fps　/　5925 帧　/　Blender 4.5 LTS**
 
 ## 镜头之外
+
+P1 里，摄影机绕到成片看不到的一侧。想看某个镜头，可以跳到 01:51 斜拍椅列、02:09 水面与倒影、02:43 暖红光晕、03:06 飞椅轨迹或 03:21 菱形灯墙。P2 是完整的 MV 复刻。
 
 - **舞台**　椅子、摄影机、灯箱与水面在三维空间中布置。人物由二维轮廓参与遮挡和反射。工程没有引用原作视频、逐帧图片序列或视频贴图。
 - **运动**　飞椅由手调姿态、Bullet 刚体与局部修正共同驱动。运镜将大范围推拉、短促停顿和细微震颤分开处理。
